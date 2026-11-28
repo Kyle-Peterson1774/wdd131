@@ -1,0 +1,126 @@
+:root {
+  --primary: #1f3a5f;
+  --accent: #f4e7c5;
+  --text: #222222;
+  --light: #ffffff;
+  --muted: #555555;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background-color: #f7f7f7;
+}
+
+header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: var(--light);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+#menu {
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: var(--light);
+  cursor: pointer;
+}
+
+nav {
+  display: none;
+  grid-column: 1 / -1;
+  flex-direction: column;
+  margin-top: 0.75rem;
+}
+
+nav.open {
+  display: flex;
+}
+
+nav a {
+  padding: 0.75rem;
+  color: var(--light);
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+nav a:hover,
+nav a.active {
+  background-color: var(--accent);
+  color: var(--primary);
+  font-weight: bold;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+main h2 {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.5rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--light);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.card h3 {
+  margin: 0;
+  padding: 0.75rem 1rem 0.25rem;
+  color: var(--primary);
+}
+
+.card p {
+  margin: 0.25rem 1rem;
+}
+
+.card .label {
+  font-weight: bold;
+  color: var(--muted);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  margin-top: 0.75rem;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--primary);
+  color: var(--light);
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
