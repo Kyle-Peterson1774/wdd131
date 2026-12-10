@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Log | Hyrox Ready</title>
+  <meta name="description" content="Log your Hyrox station times, track personal bests for each station, and review your training history.">
+  <meta name="author" content="Kyle Peterson">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/hyrox.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Hyrox <span>Ready</span></a>
+    <button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="primary-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="stations.html">Stations</a></li>
+        <li><a href="log.html" class="active" aria-current="page">Training Log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content">
+      <h1>Training Log</h1>
+      <p>Record a station time after each session. Your entries are saved in this browser so you can watch your times improve.</p>
+
+      <form action="thanks.html" method="get" id="log-form" class="log-form">
+        <label for="station">Station</label>
+        <select id="station" name="station" required>
+          <option value="" disabled selected>Choose a station</option>
+          <option value="SkiErg">SkiErg</option>
+          <option value="Sled Push">Sled Push</option>
+          <option value="Sled Pull">Sled Pull</option>
+          <option value="Burpee Broad Jumps">Burpee Broad Jumps</option>
+          <option value="Rowing">Rowing</option>
+          <option value="Farmers Carry">Farmers Carry</option>
+          <option value="Sandbag Lunges">Sandbag Lunges</option>
+          <option value="Wall Balls">Wall Balls</option>
+        </select>
+
+        <fieldset class="time-fields">
+          <legend>Time</legend>
+          <label for="minutes">Minutes</label>
+          <input type="number" id="minutes" name="minutes" min="0" max="59" required>
+          <label for="seconds">Seconds</label>
+          <input type="number" id="seconds" name="seconds" min="0" max="59" required>
+        </fieldset>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+
+        <fieldset>
+          <legend>Effort</legend>
+          <label class="inline"><input type="radio" name="effort" value="Easy" required> Easy</label>
+          <label class="inline"><input type="radio" name="effort" value="Moderate"> Moderate</label>
+          <label class="inline"><input type="radio" name="effort" value="Race pace"> Race pace</label>
+        </fieldset>
+
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" name="notes" rows="3" maxlength="200"></textarea>
+
+        <input type="submit" value="Save Time" class="button">
+      </form>
+    </section>
+
+    <section class="content">
+      <h2>History</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Station</th><th scope="col">Time</th><th scope="col">Effort</th></tr>
+          </thead>
+          <tbody id="history"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Hyrox Ready | Kyle Peterson | Sparks, Nevada</p>
+    <p><a href="references.html">References</a></p>
+    <p id="last-modified"></p>
+  </footer>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/log.js"></script>
+</body>
+</html>

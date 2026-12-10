@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyrox Ready | Train for Your First Hyrox Race</title>
+  <meta name="description" content="Hyrox Ready is a beginner's guide to Hyrox racing: the race format, all eight workout stations, and a sample training week for first-time racers.">
+  <meta name="author" content="Kyle Peterson">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/hyrox.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">Hyrox <span>Ready</span></a>
+    <button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="primary-nav">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="stations.html">Stations</a></li>
+        <li><a href="log.html">Training Log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/hero-sled-push.webp" alt="Athlete driving a loaded sled down an indoor race lane" width="1200" height="675">
+      <div class="hero-text">
+        <h1>Your First Hyrox, Done Right</h1>
+        <p>Eight kilometers of running. Eight workout stations. One finish line.</p>
+        <a href="stations.html" class="button">Explore the Stations</a>
+      </div>
+    </section>
+
+    <section class="content">
+      <h2>What Is Hyrox?</h2>
+      <p>Hyrox is an indoor fitness race that combines running with functional workouts. Every race follows the same format worldwide, so your time in one city can be compared with your time in any other. You run 1 kilometer, complete a workout station, and repeat that pattern eight times.</p>
+      <p>Because the format never changes, Hyrox rewards preparation. Knowing what each station demands, and how to pace the runs between them, is the difference between a strong first race and a painful one.</p>
+    </section>
+
+    <section class="content">
+      <h2>The Race Format</h2>
+      <ol class="race-order">
+        <li><strong>SkiErg</strong> 1,000 meters</li>
+        <li><strong>Sled Push</strong> 50 meters</li>
+        <li><strong>Sled Pull</strong> 50 meters</li>
+        <li><strong>Burpee Broad Jumps</strong> 80 meters</li>
+        <li><strong>Rowing</strong> 1,000 meters</li>
+        <li><strong>Farmers Carry</strong> 200 meters</li>
+        <li><strong>Sandbag Lunges</strong> 100 meters</li>
+        <li><strong>Wall Balls</strong> 100 reps</li>
+      </ol>
+      <p class="note">Each station comes after a 1 km run. Weights depend on your division, so check the current standards for your race before you train with them.</p>
+    </section>
+
+    <section class="content">
+      <h2>A Sample Beginner Week</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Session</th><th scope="col">Focus</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>Easy 5 km run</td><td>Aerobic base</td></tr>
+            <tr><td>Tuesday</td><td>Sled push and pull, lunges</td><td>Leg strength</td></tr>
+            <tr><td>Wednesday</td><td>Rest or mobility</td><td>Recovery</td></tr>
+            <tr><td>Thursday</td><td>4 × 1 km run + 1 station each</td><td>Race simulation</td></tr>
+            <tr><td>Friday</td><td>SkiErg and rowing intervals</td><td>Engine</td></tr>
+            <tr><td>Saturday</td><td>Wall balls, burpee broad jumps, farmers carry</td><td>Station practice</td></tr>
+            <tr><td>Sunday</td><td>Rest</td><td>Recovery</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content split">
+      <img src="images/wall-balls.webp" alt="Athlete throwing a medicine ball toward a wall target" width="600" height="400" loading="lazy">
+      <div>
+        <h2>Track Your Progress</h2>
+        <p>Log your station times after every session. Watching a sled push drop from three minutes to two is the best motivation there is.</p>
+        <a href="log.html" class="button">Open the Training Log</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Hyrox Ready | Kyle Peterson | Sparks, Nevada</p>
+    <p><a href="references.html">References</a></p>
+    <p id="last-modified"></p>
+  </footer>
+
+  <script src="scripts/common.js"></script>
+</body>
+</html>
