@@ -6,7 +6,7 @@ const stations = [
     work: "1,000 meters",
     tip: "Drive with your hips and lats, not just your arms. Start controlled; the first station sets the tone for the whole race.",
     image: "images/skierg.webp",
-    alt: "Athlete pulling the handles of a SkiErg machine"
+    alt: "Image of Hyrox SkiErg"
   },
   {
     order: 2,
@@ -15,7 +15,7 @@ const stations = [
     work: "50 meters",
     tip: "Keep your arms locked, your body low, and take short, fast steps. Never let the sled come to a full stop.",
     image: "images/sled-push.webp",
-    alt: "Athlete leaning into a loaded sled and pushing it forward"
+    alt: "Image of Hyrox sled push"
   },
   {
     order: 3,
@@ -24,7 +24,7 @@ const stations = [
     work: "50 meters",
     tip: "Sit back into your legs and pull hand over hand. Stay inside the lane box, and keep the rope tidy so it doesn't tangle.",
     image: "images/sled-pull.webp",
-    alt: "Athlete pulling a rope attached to a weighted sled"
+    alt: "Image of Hyrox sled pull"
   },
   {
     order: 4,
@@ -33,7 +33,7 @@ const stations = [
     work: "80 meters",
     tip: "Find a steady rhythm you can hold from start to finish. Step back out of the burpee instead of jumping to save your legs.",
     image: "images/burpee-broad-jump.webp",
-    alt: "Athlete jumping forward from a burpee on a race floor"
+    alt: "Image of Hyrox burpee broad jumps"
   },
   {
     order: 5,
@@ -42,7 +42,7 @@ const stations = [
     work: "1,000 meters",
     tip: "Legs, then body, then arms. Use this station to bring your heart rate down a little before the carries.",
     image: "images/rowing.webp",
-    alt: "Athlete rowing on an indoor rowing machine"
+    alt: "Image of Hyrox rowing"
   },
   {
     order: 6,
@@ -51,7 +51,7 @@ const stations = [
     work: "200 meters",
     tip: "Stand tall, brace your core, and walk fast. Grip fails before legs do, so train your grip all season.",
     image: "images/farmers-carry.webp",
-    alt: "Athlete walking while carrying a kettlebell in each hand"
+    alt: "Image of Hyrox farmers carry"
   },
   {
     order: 7,
@@ -60,7 +60,7 @@ const stations = [
     work: "100 meters",
     tip: "Keep the bag high on your shoulders and touch your back knee lightly each rep. Pick a pace you won't need to stop from.",
     image: "images/sandbag-lunges.webp",
-    alt: "Athlete lunging forward with a sandbag across the shoulders"
+    alt: "Image of Hyrox sandbag lunges"
   },
   {
     order: 8,
@@ -69,7 +69,7 @@ const stations = [
     work: "100 reps",
     tip: "Break the 100 reps into planned sets, such as 25, 25, 20, 15, 15, and rest briefly between them before you have to.",
     image: "images/wall-balls.webp",
-    alt: "Athlete throwing a medicine ball toward a wall target"
+    alt: "Image of Hyrox wall balls"
   }
 ];
 
